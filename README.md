@@ -161,6 +161,7 @@ For more information see the [Robot Framework User Guide](https://robotframework
 10. External Library - [Database Library](https://pypi.org/project/robotframework-databaselibrary/)
     * [Recipe 10.1 - Working With Databases](src/section_10/recipe101_working_with_databases.robot)
     * [Recipe 10.2 - Hacking Database View](src/section_10/recipe102_hacking_database_view.robot)
+    * [Recipe 10.3 - Checking Database Views](src/section_10/recipe103_checking_database_views.robot)
 11. External Library - [SSH](https://github.com/MarketSquare/SSHLibrary)
     * [Recipe 11.1 - Working With SSH](src/section_11/recipe111_working_with_ssh_library.robot)
     * [Recipe 11.2 - Retrieve Output from SSH Run Command](src/section_11/recipe112_retrieve_output_file_of_ssh_run_command.robot)

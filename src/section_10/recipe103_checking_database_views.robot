@@ -13,7 +13,7 @@ Documentation     CONTEXT:
 Library           Collections
 Library           String
 Library           DatabaseLibrary
-Test Tags         py3.11    py3.12
+Test Tags         py3.11    py3.12    py3.13
 Test Setup        Create Example Views
 Test Teardown     Disconnect From All Databases
 

@@ -13,7 +13,7 @@ jobs:
       fail-fast: false
       matrix:
         os: ['ubuntu-latest', 'windows-latest']  # removed 'macos-latest' to avoid CI queuing
-        python-version: ['3.11', '3.12']
+        python-version: ['3.11', '3.12', '3.13']
         node-version: [24]
     runs-on: ${{ matrix.os }}
 
@@ -35,7 +35,6 @@ jobs:
       - name: Init Browser
         run:
           rfbrowser init
-        if: matrix.python-version != 3.6
       # - name: Run Robocop
       #   run:
       #     robocop check --reports rules_by_id --exclude missing-doc-* --ignore section_19\* --custom-rules tests/robocop_rules.py src

@@ -12,7 +12,7 @@ Documentation     CONTEXT:
 Library           OperatingSystem
 Library           String
 Library           DatabaseLibrary
-Test Tags         py3.11    py3.12
+Test Tags         py3.11    py3.12    py3.13
 Suite Teardown    Disconnect From All Databases
 
 *** Variables ***

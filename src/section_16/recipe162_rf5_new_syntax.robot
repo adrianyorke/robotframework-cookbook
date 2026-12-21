@@ -26,7 +26,7 @@ Documentation    CONTEXT:
 ...              https://github.com/robotframework/robotframework/blob/master/doc/releasenotes/rf-5.0.rst
 ...              Related Issue(s):
 ...              https://github.com/adrianyorke/robotframework-cookbook/issues/61
-Test Tags        py3.11    py3.12
+Test Tags        py3.11    py3.12    py3.13
 
 *** Variables ***
 ${recipe}         Recipe 16.2 Robot Framework 5 - New Syntax

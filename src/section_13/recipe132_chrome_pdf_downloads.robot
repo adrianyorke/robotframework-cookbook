@@ -14,7 +14,7 @@ Metadata          Recipe    ${RECIPE}
 Metadata          Level    ${LEVEL}
 Metadata          Category    ${CATEGORY}
 Library           OperatingSystem
-Test Tags         py3.11    py3.12
+Test Tags         py3.11    py3.12    py3.13
 
 
 *** Variables ***

@@ -175,6 +175,7 @@ For more information see the [Robot Framework User Guide](https://robotframework
     * [Recipe 14.1 - AWS Simple Storage Service (S3)](src/section_14/recipe141_aws_simple_storage_service.robot)
 15. External Library - [Robot Framework Browser library powered by Playwright.](https://github.com/MarketSquare/robotframework-browser)
     * [Recipe 15.1 - Working With Browser Contexts](src/section_15/recipe151_working_with_browser_contexts.robot)
+    * [Recipe 15.2 - Accessibility Smoke Tests](src/section_15/recipe152_accessibility_smoke_tests.robot)
 16. Robot Framework - Exploring New Syntax Introduced by Significant Releases
     * [Recipe 16.1 - Robot Framework 4 - New Syntax](src/section_16/recipe161_rf4_new_syntax.robot)
     * [Recipe 16.2 - Robot Framework 5 - New Syntax](src/section_16/recipe162_rf5_new_syntax.robot)

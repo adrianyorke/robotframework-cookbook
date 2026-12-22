@@ -22,9 +22,9 @@ Test Tags         no-ci-testing
 ${recipe}         Recipe 11.1 Working With SSH Library
 ${level}          Advanced
 ${category}       External Library: SSH
-${HOST}           YOUR_HOST
-${USERNAME}       YOUR_USERNAME
-${PASSWORD}       YOUR_PASSWORD
+${host}           YOUR_HOST
+${username}       YOUR_USERNAME
+${password}       YOUR_PASSWORD
 
 *** Test Cases ***
 Execute Command And Verify Output
@@ -53,5 +53,5 @@ Executing Commands In An Interactive Session
 
 *** Keywords ***
 Open Connection And Log In
-   Open Connection     ${HOST}
-   Login               ${USERNAME}        ${PASSWORD}
+   Open Connection     ${host}
+   Login               ${username}        ${password}

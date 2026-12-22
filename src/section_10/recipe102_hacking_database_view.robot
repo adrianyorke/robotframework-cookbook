@@ -22,22 +22,22 @@ Suite Teardown    Disconnect From All Databases
 ${recipe}         Recipe 10.2 Breaking Database View
 ${level}          Advanced
 ${category}       External Library: DatabaseLibrary
-${DBName}         my_db_test_102
+${dbname}         my_db_test_102
 
 *** Test Cases ***
 Remove old DB if exists
     [Tags]    smoke
     ${TEMPDIR} =    Replace String    ${TEMPDIR}    \\    \\\\
-    ${Status}    ${value} =    Run Keyword And Ignore Error    File Should Not Exist    ${TEMPDIR}/${DBName}.db
-	Log    ${Status}
-    Run Keyword If    "${Status}" == "FAIL"    Run Keyword And Ignore Error    Remove File    ${TEMPDIR}/${DBName}.db
-    File Should Not Exist    ${TEMPDIR}/${DBName}.db
+    ${status}    ${value} =    Run Keyword And Ignore Error    File Should Not Exist    ${TEMPDIR}/${dbname}.db
+	Log    ${status}
+    Run Keyword If    "${status}" == "FAIL"    Run Keyword And Ignore Error    Remove File    ${TEMPDIR}/${dbname}.db
+    File Should Not Exist    ${TEMPDIR}/${dbname}.db
     Comment    Sleep    1s
 
 Connect
     [Tags]    smoke
     ${TEMPDIR} =    Replace String    ${TEMPDIR}    \\    \\\\
-    Connect To Database    sqlite3    database=${TEMPDIR}/${DBName}.db
+    Connect To Database    sqlite3    database=${TEMPDIR}/${dbname}.db
 
 Create User Table
     [Tags]    smoke

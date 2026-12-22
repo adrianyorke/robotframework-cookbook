@@ -45,13 +45,13 @@ Open Connection And Log In
     ...                          but if you have ssh enabled on your local machine and your public key added to ~/.ssh/authorized_keys,
     ...                          you _can_ run this to with no changes and it will work, assuming your environment is a pretty typical setup.
 
-    ${HOST}                      OS.Run                         hostname
-    ${USER}                      OS.Get Environment Variable    USER
-    ${HOME}                      OS.Get Environment Variable    HOME
-    SSH.Open Connection          ${HOST}
-    SSH.Login With Public Key    ${USER}                        ${HOME}/.ssh/id_rsa
+    ${host}                      OS.Run                         hostname
+    ${user}                      OS.Get Environment Variable    USER
+    ${home}                      OS.Get Environment Variable    HOME
+    SSH.Open Connection          ${host}
+    SSH.Login With Public Key    ${user}                        ${home}/.ssh/id_rsa
 
-Run Remote ${Command} And Get ${File} Output
+Run Remote ${command} And Get ${file} Output
     [Documentation]          This keyword uses a variable keyword name, meaning that it can be called by any name which matches
     ...                      the name defined, but with any string in place of the variables. It is one of the more extravagant
     ...                      features of robot and may feel too quirky to some python developers. But depending on style choices
@@ -61,16 +61,16 @@ Run Remote ${Command} And Get ${File} Output
     ...                      and returns the local file location so you can print to console or do whatever you need to do with
     ...                      the content, for example passing it to another keyword.
 
-    SSH.Execute Command      ${Command}
-    SSH.File Should Exist    ${File}
+    SSH.Execute Command      ${command}
+    SSH.File Should Exist    ${file}
 
-    ${downloaded_file}       _Get Remote ${File}
+    ${downloaded_file}       _Get Remote ${file}
     RETURN                   ${downloaded_file}
 
-_Get Remote ${File}
+_Get Remote ${file}
     [Documentation]          Supporting Keyword, gets file from remote server and stores it to a temporary directory.
     ...                      Returns the downloaded file's path
 
-    SSH.Get File             ${File}               ${TEMPDIR}/${File}
-    OS.File Should Exist     ${TEMPDIR}/${File}    msg="Error, file was not downloaded correctly"
-    RETURN                   ${TEMPDIR}/${File}
+    SSH.Get File             ${file}               ${TEMPDIR}/${file}
+    OS.File Should Exist     ${TEMPDIR}/${file}    msg="Error, file was not downloaded correctly"
+    RETURN                   ${TEMPDIR}/${file}

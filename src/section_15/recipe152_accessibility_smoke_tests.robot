@@ -11,9 +11,9 @@ Documentation     CONTEXT:
 ...               | npm install --no-save --no-package-lock axe-core@4.11.0
 ...               | robot src/section_15/recipe152_accessibility_smoke_tests.robot
 ...               The fixture and engine stay local; no website, CDN or account is needed when running.
-Metadata          Recipe    ${RECIPE}
-Metadata          Level    ${LEVEL}
-Metadata          Category    ${CATEGORY}
+Metadata          Recipe    ${recipe}
+Metadata          Level    ${level}
+Metadata          Category    ${category}
 Library           OperatingSystem
 Library           Browser
 Suite Setup       New Browser    chromium
@@ -23,11 +23,11 @@ Test Tags         py3.11    py3.12    py3.13
 
 
 *** Variables ***
-${RECIPE}         Recipe 15.2 Accessibility Smoke Tests
-${LEVEL}          Intermediate
-${CATEGORY}       External Library: Browser
-${FIXTURE}        ${CURDIR}/../../data/newsletter_signup.html
-${AXE_JS}         ${CURDIR}/../../node_modules/axe-core/axe.min.js
+${recipe}         Recipe 15.2 Accessibility Smoke Tests
+${level}          Intermediate
+${category}       External Library: Browser
+${fixture}        ${CURDIR}/../../data/newsletter_signup.html
+${axe_js}         ${CURDIR}/../../node_modules/axe-core/axe.min.js
 
 
 *** Test Cases ***
@@ -45,9 +45,9 @@ A Keyboard User Can Subscribe
 Scan The Form For WCAG Violations
     [Documentation]    Report each failed axe rule with its affected elements as CSS selectors.
     [Tags]    no-ci-testing
-    File Should Exist    ${AXE_JS}
-    ...    Install axe-core as described in this recipe, or pass --variable AXE_JS:<path>.
-    ${source}=    Get File    ${AXE_JS}
+    File Should Exist    ${axe_js}
+    ...    Install axe-core as described in this recipe, or pass --variable axe_js:<path>.
+    ${source}=    Get File    ${axe_js}
     Evaluate JavaScript    ${None}
     ...    source => {
     ...    const script = document.createElement("script");
@@ -68,5 +68,5 @@ Scan The Form For WCAG Violations
 *** Keywords ***
 Open Signup Form
     [Documentation]    Start each test with fresh focus; convert the fixture path to a cross-platform file URL.
-    ${url}=    Evaluate    pathlib.Path($FIXTURE).resolve().as_uri()    modules=pathlib
+    ${url}=    Evaluate    pathlib.Path($fixture).resolve().as_uri()    modules=pathlib
     New Page    ${url}

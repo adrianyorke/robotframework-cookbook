@@ -7,20 +7,20 @@ Documentation     CONTEXT:
 ...               and pass the returned object to Open Browser before navigating to the PDF:
 ...               | ${options}= | Create PDF Download Options | ${OUTPUT DIR}${/}downloads |
 ...               | Open Browser | about:blank | chrome | options=${options} |
-...               For Selenium Grid, add remote_url=${GRID URL} to Open Browser. The absolute
+...               For Selenium Grid, add remote_url=${grid url} to Open Browser. The absolute
 ...               download path must be writable on the browser host, not the test runner.
 ...               Use Robot booleans so the preferences become JSON booleans, not strings.
-Metadata          Recipe    ${RECIPE}
-Metadata          Level    ${LEVEL}
-Metadata          Category    ${CATEGORY}
+Metadata          Recipe    ${recipe}
+Metadata          Level    ${level}
+Metadata          Category    ${category}
 Library           OperatingSystem
 Test Tags         py3.11    py3.12    py3.13
 
 
 *** Variables ***
-${RECIPE}         Recipe 13.2 Chrome PDF Downloads
-${LEVEL}          Intermediate
-${CATEGORY}       External Library: SeleniumLibrary
+${recipe}         Recipe 13.2 Chrome PDF Downloads
+${level}          Intermediate
+${category}       External Library: SeleniumLibrary
 
 
 *** Test Cases ***

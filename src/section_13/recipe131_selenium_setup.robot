@@ -30,14 +30,14 @@ ${recipe}         Recipe 13.1 Selenium Setup
 ${level}          Intermediate
 ${category}       External Library: SeleniumLibrary
 
-${URL}            https://the-internet.herokuapp.com/dynamic_loading/1
-${HIDDEN_DIV}     xpath://div[@id="finish"]
-${HIDDEN_TEXT}    Hello World!
-${START_BUTTON}   xpath://div[@id="start"]/button
+${url}            https://the-internet.herokuapp.com/dynamic_loading/1
+${hidden_div}     xpath://div[@id="finish"]
+${hidden_text}    Hello World!
+${start_button}   xpath://div[@id="start"]/button
 
 *** Test Cases ***
-Open Page With Firefox and wait for element to appear       Firefox   ${URL}
-Open Page With Chrome and wait for element to appear        Chrome    ${URL}
+Open Page With Firefox and wait for element to appear       Firefox   ${url}
+Open Page With Chrome and wait for element to appear        Chrome    ${url}
 
 *** Keywords ***
 Click And Wait
@@ -52,9 +52,9 @@ Click And Wait
     [Arguments]                   ${browser}      ${url}
 
     Setup Browser                 ${browser}      ${url}
-    Element Text Should Not Be    ${HIDDEN_DIV}   ${HIDDEN_TEXT}
-    Click Button                  ${START_BUTTON}
-    Element Text Should Be        ${HIDDEN_DIV}   ${HIDDEN_TEXT}
+    Element Text Should Not Be    ${hidden_div}   ${hidden_text}
+    Click Button                  ${start_button}
+    Element Text Should Be        ${hidden_div}   ${hidden_text}
 
 Setup Browser
     [Arguments]                   ${browser}      ${ur}

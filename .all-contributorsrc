@@ -200,6 +200,15 @@
       "contributions": [
         "code"
       ]
+    },
+    {
+      "login": "jedfoong",
+      "name": "Jed Foong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/133477157?v=4",
+      "profile": "https://github.com/jedfoong",
+      "contributions": [
+        "code"
+      ]
     }
   ],
   "contributorsPerLine": 7,

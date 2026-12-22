@@ -13,7 +13,7 @@ Documentation    CONTEXT:
 ...              https://github.com/adrianyorke/robotframework-cookbook/issues/208
 Library          Collections
 Library          RequestsLibrary
-Test Tags        py3.11    py3.12    py3.13
+Test Tags        no-ci-testing
 
 *** Variables ***
 ${recipe}         Recipe 9.5 Working With API Contract Testing

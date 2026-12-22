@@ -191,6 +191,15 @@
       "contributions": [
         "code"
       ]
+    },
+    {
+      "login": "provop",
+      "name": "varchasva_1234",
+      "avatar_url": "https://avatars.githubusercontent.com/u/222076890?v=4",
+      "profile": "https://github.com/provop",
+      "contributions": [
+        "code"
+      ]
     }
   ],
   "contributorsPerLine": 7,

@@ -23,7 +23,7 @@ ${category}       External Library: RequestsLibrary
 *** Test Cases ***
 Validate Github User Response Contract
     Create Session    github    https://api.github.com
-    ${response} =    GET On Session    github    /users/adrianyorke
+    ${response} =    GET On Session    github    /users/adrianyorke    expected_status=any
     Should Be Equal As Strings    ${response.status_code}    200
     ${content_type} =    Evaluate    $response.headers['Content-Type']
     Should Be Equal As Strings    ${content_type}    application/json; charset=utf-8

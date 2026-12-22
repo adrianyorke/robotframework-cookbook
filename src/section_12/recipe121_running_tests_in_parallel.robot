@@ -22,23 +22,23 @@ Test Tags        pabot    py3.11    py3.12    py3.13
 ${recipe}         Recipe 12.1 Running Tests in Parallel
 ${level}          Intermediate
 ${category}       External Library: pabot
-${DELAY}          5
+${delay}          5
 
 *** Test Cases ***
 Test Case 1
-    Log      Starting Test Case 1 using delay ${DELAY}
-    Sleep    ${DELAY}
+    Log      Starting Test Case 1 using delay ${delay}
+    Sleep    ${delay}
 
 Test Case 2
-    Log      Starting Test Case 2 using delay ${DELAY}
-    Sleep    ${DELAY}
+    Log      Starting Test Case 2 using delay ${delay}
+    Sleep    ${delay}
     Run Keyword And Ignore Error    Should Be Equal    foo    bar
 
 Test Case 3
-    Log      Starting Test Case 3 using delay ${DELAY}
-    Sleep    ${DELAY}
+    Log      Starting Test Case 3 using delay ${delay}
+    Sleep    ${delay}
 
 Test Case 4
-    Log      Starting Test Case 4 using delay ${DELAY}
-    Sleep    ${DELAY}
+    Log      Starting Test Case 4 using delay ${delay}
+    Sleep    ${delay}
     Run Keyword And Ignore Error    Should Be Equal    foo    bar

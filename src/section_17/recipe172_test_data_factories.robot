@@ -5,13 +5,13 @@ Documentation    CONTEXT:
 ...              Build the three dictionaries in memory. Each factory accepts the parent ID instead of
 ...              guessing which user or account to link. Faker generates the variable fields; the profile
 ...              supplies a reserved email domain and currency. No accounts are created outside the test.
-...              Select a profile with --variable FACTORY_ENV:staging (the default is test).
+...              Select a profile with --variable factory_env:staging (the default is test).
 ...              Install the external library with: pip install robotframework-faker
 ...              SEE ALSO:
 ...              https://github.com/adrianyorke/robotframework-cookbook/issues/211
-Metadata         Recipe    ${RECIPE}
-Metadata         Level    ${LEVEL}
-Metadata         Category    ${CATEGORY}
+Metadata         Recipe    ${recipe}
+Metadata         Level    ${level}
+Metadata         Category    ${category}
 
 Library          Collections
 Library          FakerLibrary
@@ -20,19 +20,19 @@ Test Tags        py3.11    py3.12    py3.13
 
 
 *** Variables ***
-${RECIPE}             Recipe 17.2 Working With Test Data Factories
-${LEVEL}              Intermediate
-${CATEGORY}           External Library: FakerLibrary
-${FACTORY_ENV}        test
-&{TEST_PROFILE}       email_domain=example.test    currency=EUR
-&{STAGING_PROFILE}    email_domain=staging.example.test    currency=USD
-&{PROFILES}           test=${TEST_PROFILE}    staging=${STAGING_PROFILE}
+${recipe}             Recipe 17.2 Working With Test Data Factories
+${level}              Intermediate
+${category}           External Library: FakerLibrary
+${factory_env}        test
+&{test_profile}       email_domain=example.test    currency=EUR
+&{staging_profile}    email_domain=staging.example.test    currency=USD
+&{profiles}           test=${test_profile}    staging=${staging_profile}
 
 
 *** Test Cases ***
 Create Related Records For The Selected Environment
     [Documentation]    Choose fixture defaults once and pass the generated IDs down the chain.
-    ${profile} =    Get From Dictionary    ${PROFILES}    ${FACTORY_ENV}
+    ${profile} =    Get From Dictionary    ${profiles}    ${factory_env}
     ${user} =    Make User    ${profile}[email_domain]
     ${account} =    Make Account    ${user}[id]    ${profile}[currency]
     ${order} =    Make Order    ${account}[id]
@@ -46,9 +46,9 @@ Create Related Records For The Selected Environment
 
 Override Account Currency Without Changing The User
     [Documentation]    Build a second account for the same user with a different currency.
-    ${user} =    Make User    ${TEST_PROFILE}[email_domain]
-    ${euro_account} =    Make Account    ${user}[id]    ${TEST_PROFILE}[currency]
-    ${dollar_account} =    Make Account    ${user}[id]    ${STAGING_PROFILE}[currency]
+    ${user} =    Make User    ${test_profile}[email_domain]
+    ${euro_account} =    Make Account    ${user}[id]    ${test_profile}[currency]
+    ${dollar_account} =    Make Account    ${user}[id]    ${staging_profile}[currency]
 
     Should Be Equal    ${euro_account}[currency]    EUR
     Should Be Equal    ${dollar_account}[currency]    USD

@@ -20,12 +20,12 @@ Test Tags         no-ci-testing
 ${recipe}         Recipe 14.1 AWS Simple Storage Service
 ${level}          Intermediate
 ${category}       External Library: AWSLibrary
-${REGION}         us-east-1
-${BUCKET}         YOUR_BUCKET_NAME_GOES_HERE
-${KEY}            YOUR_FILE_PATH_GOES_HERE
+${region}         us-east-1
+${bucket}         YOUR_BUCKET_NAME_GOES_HERE
+${key}            YOUR_FILE_PATH_GOES_HERE
 
 *** Test Cases ***
 Check Key Exists In Bucket
     Log Variables
-    Create Session With Keys    ${REGION}    %{AWS_ACCESS_KEY_ID}    %{AWS_SECRET_ACCESS_KEY}
-    Key Should Exist            ${BUCKET}    ${KEY}
+    Create Session With Keys    ${region}    %{AWS_ACCESS_KEY_ID}    %{AWS_SECRET_ACCESS_KEY}
+    Key Should Exist            ${bucket}    ${key}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Newsletter signup</title>
+  <style>
+    body { background: white; color: #222; font: 1rem/1.5 sans-serif; }
+    :focus-visible { outline: 3px solid #0645ad; outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Newsletter signup</h1>
+    <p>Get our monthly reading list.</p>
+    <form>
+      <label for="email">Email address</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+    <p role="status"></p>
+  </main>
+  <script>
+    document.querySelector("form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      document.querySelector('[role="status"]').textContent = "Subscribed";
+    });
+  </script>
+</body>
+</html>

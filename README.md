@@ -182,6 +182,7 @@ For more information see the [Robot Framework User Guide](https://robotframework
     * [Recipe 16.4 - Robot Framework 7 - New Syntax](src/section_16/recipe164_rf7_new_syntax.robot)
 17. External Library - [Faker](https://github.com/MarketSquare/robotframework-faker)
     * [Recipe 17.1 - Faker Basic Tests](src/section_17/recipe171_faker_basic_tests.robot)
+    * [Recipe 17.2 - Working With Test Data Factories](src/section_17/recipe172_test_data_factories.robot)
 18. Working With Resource Files
     * [Recipe 18.1 - Working With Resource Files](src/section_18/recipe181_working_with_resource_files.robot)
 19. Case Studies

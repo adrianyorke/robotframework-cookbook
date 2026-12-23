@@ -19,7 +19,7 @@ Library           Browser
 Suite Setup       New Browser    chromium
 Suite Teardown    Close Browser
 Test Setup        Open Signup Form
-Test Tags         py3.11    py3.12    py3.13
+Test Tags         py3.11    py3.12    py3.13    py3.14
 
 
 *** Variables ***

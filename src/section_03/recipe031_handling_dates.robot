@@ -9,7 +9,7 @@ Documentation    CONTEXT:
 ...              instead of number or time string formats,
 ...              - using extended variable syntax.
 Library          DateTime
-Test Tags        py3.11    py3.12    py3.13
+Test Tags        py3.11    py3.12    py3.13    py3.14
 
 *** Variables ***
 ${recipe}         Recipe 3.1 Handling Dates

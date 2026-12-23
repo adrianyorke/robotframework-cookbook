@@ -14,7 +14,7 @@ Documentation    CONTEXT:
 ...              https://github.com/adrianyorke/robotframework-cookbook/issues/188
 Library          Collections
 Library          RequestsLibrary
-Test Tags        py3.11    py3.12    py3.13
+Test Tags        py3.11    py3.12    py3.13    py3.14
 
 *** Variables ***
 ${recipe}         Recipe 9.4 Working With World Time And Weather API

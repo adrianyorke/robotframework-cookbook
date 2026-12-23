@@ -25,7 +25,7 @@ Documentation    CONTEXT:
 ...              https://github.com/robotframework/robotframework/blob/master/doc/releasenotes/rf-7.0.rst
 ...              Related Issue(s):
 ...              https://github.com/adrianyorke/robotframework-cookbook/issues/133
-Test Tags        py3.11    py3.12    py3.13    regression
+Test Tags        py3.11    py3.12    py3.13    py3.14    regression
 Keyword Tags     rf7
 
 *** Variables ***

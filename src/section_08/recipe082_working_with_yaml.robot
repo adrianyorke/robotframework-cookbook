@@ -12,7 +12,7 @@ Documentation    CONTEXT:
 ...              module (PyYAML) to be installed.
 ...              SEE ALSO:
 ...              https://github.com/adrianyorke/robotframework-cookbook/issues/64
-Test Tags        py3.11    py3.12    py3.13
+Test Tags        py3.11    py3.12    py3.13    py3.14
 Library          Collections
 
 *** Variables ***

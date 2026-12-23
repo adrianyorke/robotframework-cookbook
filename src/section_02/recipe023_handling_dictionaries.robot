@@ -10,7 +10,7 @@ Documentation    CONTEXT:
 ...              checking membership.
 ...              Recipe 041 demonstrates using list & dictionaries using only BuiltIn library keywords.
 Library          Collections
-Test Tags        py3.11    py3.12    py3.13
+Test Tags        py3.11    py3.12    py3.13    py3.14
 
 *** Variables ***
 ${recipe}         Recipe 2.3 Handling Dictionaries

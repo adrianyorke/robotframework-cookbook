@@ -5,7 +5,7 @@ Documentation    CONTEXT:
 ...              DISCUSSION:
 ...              This recipe demonstrates using keywords from String standard library.
 Library          String
-Test Tags        py3.11    py3.12    py3.13
+Test Tags        py3.11    py3.12    py3.13    py3.14
 
 *** Variables ***
 ${recipe}         Recipe 7.1 String Manipulation Examples

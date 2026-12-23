@@ -13,7 +13,7 @@ Documentation    CONTEXT:
 ...              # Deprecated in RF 6.0:    Import Library    Collections    WITH NAME    C
 ...              Import Library    Collections    AS    C
 ...              - The Test Tags setting was introduced in Robot Framework 6.
-...              This recipe uses Test Tags for the py3.11, py3.12 and py3.13 tags.
+...              This recipe uses Test Tags for the py3.11, py3.12, py3.13 and py3.14 tags.
 ...              - Keyword Tags is a new setting which tags all keywords in
 ...              the suite file or a resource file.  It is used in this
 ...              recipe to tag the Log Recipe keyword below.
@@ -32,7 +32,7 @@ Documentation    CONTEXT:
 ...              https://github.com/robotframework/robotframework/blob/master/doc/releasenotes/rf-6.0.rst
 ...              Related Issue(s):
 ...              https://github.com/adrianyorke/robotframework-cookbook/issues/71
-Test Tags        py3.11    py3.12    py3.13
+Test Tags        py3.11    py3.12    py3.13    py3.14
 Keyword Tags     rf6
 
 *** Variables ***

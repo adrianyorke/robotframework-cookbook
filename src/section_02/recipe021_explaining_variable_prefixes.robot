@@ -17,7 +17,7 @@ Documentation    CONTEXT:
 ...              BuiltIn library also has keywords for creating lists and dictionaries, checking
 ...              length or count and checking membership or equality.
 Library          Collections
-Test Tags        py3.11    py3.12    py3.13
+Test Tags        py3.11    py3.12    py3.13    py3.14
 
 *** Variables ***
 ${recipe}         Recipe 2.1 Explaining Variable Prefixes

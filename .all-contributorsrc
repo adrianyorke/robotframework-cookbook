@@ -209,6 +209,15 @@
       "contributions": [
         "code"
       ]
+    },
+    {
+      "login": "fazal-bhinder",
+      "name": "Fazal Singh Bhinder",
+      "avatar_url": "https://avatars.githubusercontent.com/u/163873947?v=4",
+      "profile": "http://fazal-two.vercel.app",
+      "contributions": [
+        "code"
+      ]
     }
   ],
   "contributorsPerLine": 7,

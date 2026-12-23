@@ -13,7 +13,7 @@ jobs:
       fail-fast: false
       matrix:
         os: ['ubuntu-latest', 'windows-latest']  # removed 'macos-latest' to avoid CI queuing
-        python-version: ['3.11', '3.12', '3.13']
+        python-version: ['3.11', '3.12', '3.13', '3.14']
         node-version: [24]
     runs-on: ${{ matrix.os }}
 

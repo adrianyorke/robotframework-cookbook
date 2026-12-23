@@ -13,7 +13,7 @@ Documentation    CONTEXT:
 ...              SEE ALSO:
 ...              Related Issue(s):
 ...              https://github.com/adrianyorke/robotframework-cookbook/issues/72
-Test Tags        py3.11    py3.12    py3.13
+Test Tags        py3.11    py3.12    py3.13    py3.14
 Library          FakerLibrary
 Library          Collections
 

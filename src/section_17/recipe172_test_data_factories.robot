@@ -16,7 +16,7 @@ Metadata         Category    ${category}
 Library          Collections
 Library          FakerLibrary
 
-Test Tags        py3.11    py3.12    py3.13
+Test Tags        py3.11    py3.12    py3.13    py3.14
 
 
 *** Variables ***

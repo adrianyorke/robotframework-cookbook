@@ -12,7 +12,7 @@ Documentation    CONTEXT:
 ...              This recipe has no external dependencies.
 ...              SEE ALSO:
 ...              https://github.com/adrianyorke/robotframework-cookbook/issues/153
-Test Tags        py3.11    py3.12    py3.13
+Test Tags        py3.11    py3.12    py3.13    py3.14
 Library          Collections
 
 *** Variables ***

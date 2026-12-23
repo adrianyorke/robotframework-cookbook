@@ -19,7 +19,7 @@ Documentation    CONTEXT:
 ...              Related Issue(s):
 ...              https://github.com/adrianyorke/robotframework-cookbook/issues/51
 Library          DateTime
-Test Tags        py3.11    py3.12    py3.13
+Test Tags        py3.11    py3.12    py3.13    py3.14
 
 *** Variables ***
 ${recipe}         Recipe 16.1 Robot Framework 4 - New Syntax

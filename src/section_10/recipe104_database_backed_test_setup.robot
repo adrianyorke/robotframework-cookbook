@@ -14,7 +14,7 @@ Library          DatabaseLibrary
 Test Setup       Seed Book Inventory
 Test Teardown    Remove Database Fixture
 
-Test Tags        py3.11    py3.12    py3.13
+Test Tags        py3.11    py3.12    py3.13    py3.14
 
 
 *** Variables ***

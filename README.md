@@ -42,6 +42,8 @@ Contributions from the wider community are most welcome! Contributions can be ei
 
 We welcome pull requests from both human and AI contributors. AI generated pull requests are welcome, but AI slop is not, so please make sure you follow the instructions and test all changes locally before submitting.
 
+If you would like to work on an issue in the backlog, please assign the issue to yourself and change the status of the relevant issue to `In progress` so nobody else starts work on that issue. If you decide to abandon your work, please change the status of the related issue back to `Backlog`.
+
 We recommend using [Robocop](https://github.com/MarketSquare/robotframework-robocop) (Robotidy is integrated into Robocop as of 6.0) to standardise Robot Framework code and check that scripts are clean before submission.
 
 Robocop can be installed using pip:

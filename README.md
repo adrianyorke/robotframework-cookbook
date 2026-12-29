@@ -5,7 +5,7 @@
 # Robot Framework Cookbook
 
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-22-orange.svg?style=flat-square)](#contributors-)
+[![All Contributors](https://img.shields.io/badge/all_contributors-23-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 [![Actions Status](https://github.com/adrianyorke/robotframework-cookbook/workflows/Continuous%20integration/badge.svg)](https://github.com/adrianyorke/robotframework-cookbook/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/license/MIT)
@@ -231,6 +231,7 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/e
     </tr>
     <tr>
       <td align="center" valign="top" width="14.28%"><a href="http://fazal-two.vercel.app"><img src="https://avatars.githubusercontent.com/u/163873947?v=4&size=100" width="100px" height="100px" alt="Fazal Singh Bhinder"/><br /><sub><b>Fazal Singh Bhinder</b></sub></a><br /><a href="https://github.com/adrianyorke/robotframework-cookbook/commits?author=fazal-bhinder" title="Code">💻</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="http://lahagetutoring.com"><img src="https://avatars.githubusercontent.com/u/106047025?v=4&size=100" width="100px" height="100px" alt="Jude Lahage"/><br /><sub><b>Jude Lahage</b></sub></a><br /><a href="https://github.com/adrianyorke/robotframework-cookbook/commits?author=judelahage" title="Code">💻</a></td>
     </tr>
   </tbody>
 </table>
